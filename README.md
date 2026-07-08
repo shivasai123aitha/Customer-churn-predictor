@@ -1,5 +1,6 @@
 # Telecom Customer Churn Prediction
 
+## InternId:CITS6520
 ## 📌 Project Overview
 
 The **Telecom Customer Churn Prediction** project uses Machine Learning to predict whether a telecom customer is likely to **stay with the company** or **leave the service (churn)** based on customer demographics, subscription details, and billing information.
@@ -106,8 +107,7 @@ The prediction enables businesses to reduce customer loss through targeted reten
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/Telecom_Customer_Churn.git
-cd Telecom_Customer_Churn
+https://github.com/shivasai123aitha/Customer-churn-predictor
 ```
 
 ### 2. Install Dependencies
